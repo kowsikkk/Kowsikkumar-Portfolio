@@ -1,0 +1,226 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0a12">
+  <meta name="description" content="Kowsik Kumar P, software engineering portfolio featuring Java, Spring Boot, React and four deployed projects.">
+  <title>Kowsik Kumar P | Software Engineer</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/scales.js" defer></script>
+  <script src="dragon.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#work">Skip to projects</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="34" height="34" alt=""> <span>Kowsik Kumar <span class="brand-initial">P</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="intro" aria-labelledby="hero-title">
+      <div class="hero-pin">
+        <div class="hero-stage" id="hero-stage">
+          <div class="scene" id="dragon-scene" data-stage="0" data-view="art" aria-hidden="true">
+            <div class="scene-image scene-image--egg"></div>
+            <div class="scene-image scene-image--hatch"></div>
+            <div class="scene-image scene-image--grow"></div>
+            <div class="scene-image scene-image--flight"></div>
+            <canvas id="dragon-canvas"></canvas>
+            <div class="scene-light"></div>
+          </div>
+          <div class="shell hero-inner">
+            <div class="hero-copy">
+              <h1 id="hero-title">Kowsik Kumar P<span>.</span></h1>
+              <h2 id="scene-title">Before the first flight</h2>
+              <p class="hero-description" id="scene-description">I build full-stack applications with Java, Spring Boot, and React.</p>
+              <div class="actions">
+                <a class="button button--primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+                <a class="button button--quiet" href="https://github.com/kowsikkk" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="scene-tools" hidden>
+              <span class="scene-index" id="scene-index">01 / 04</span>
+              <button type="button" id="view-mode" hidden>View artwork</button>
+            </div>
+          </div>
+        </div>
+        <div class="shell lifecycle" hidden>
+          <div class="stage-list" role="group" aria-label="Dragon lifecycle stages">
+            <button type="button" data-scene="0" aria-pressed="true"><span>01</span> Egg</button>
+            <button type="button" data-scene="1" aria-pressed="false"><span>02</span> Hatch</button>
+            <button type="button" data-scene="2" aria-pressed="false"><span>03</span> Grow</button>
+            <button type="button" data-scene="3" aria-pressed="false"><span>04</span> Flight</button>
+          </div>
+          <div class="lifecycle-actions">
+            <button type="button" class="step-button" id="previous-scene" aria-label="Previous chapter" disabled>←</button>
+            <button type="button" class="step-button step-button--next" id="next-scene">Next: Hatch <span aria-hidden="true">→</span></button>
+            <a class="step-button step-button--next" id="chapter-work" href="#work" hidden>Selected work <span aria-hidden="true">↓</span></a>
+          </div>
+          <span class="visually-hidden" id="scene-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <p><a href="#resolveit">ResolveIT</a> &middot; <a href="#words">Word Suggestion</a> &middot; <a href="#eduquest">EduQuest</a> &middot; <a href="#support">Customer Support</a></p>
+      </div>
+      <div class="project-grid">
+        <article class="project" id="resolveit" aria-labelledby="resolve-title">
+          <div class="project-art project-art--resolve" aria-hidden="true">
+            <div class="diagram">
+              <div class="diagram-title"><span class="signal"></span> Grievance workflow</div>
+              <div class="flow"><span>Submit</span><i>→</i><span>Assign</span><i>→</i><span>Resolve</span></div>
+              <div class="diagram-roles"><span>User</span><span>Officer</span><span>Admin</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type"><span>01 / 04</span> Infosys Springboard internship project</p>
+            <h3 id="resolve-title">ResolveIT</h3>
+            <p>I built a complaint workflow that lets people report an issue anonymously or through a verified account, then follow the case to resolution.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>React</li><li>MySQL</li></ul>
+            <dl class="case-notes">
+              <div><dt>Intake and privacy</dt><dd>I separated anonymous reporting from account-based submissions and added email verification. Users can track their own complaints while officers work through their assigned cases.</dd></div>
+              <div><dt>Access control</dt><dd>I used Spring Security and JWTs to enforce permissions for users, officers, and administrators. Each role has a dedicated React dashboard.</dd></div>
+              <div><dt>Case management</dt><dd>I connected the dashboards to Spring Boot REST endpoints and MySQL so administrators can assign complaints, review their status, and report on resolutions.</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="https://resolveit-kk.vercel.app" target="_blank" rel="noopener" aria-label="ResolveIT live demo">Live demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/kowsikkk/ResolveIT-Smart-Grievance-and-Feedback-Management-System" target="_blank" rel="noopener" aria-label="ResolveIT source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="words" aria-labelledby="trie-title">
+          <div class="project-art project-art--trie" aria-hidden="true">
+            <div class="trie-art">
+              <div class="trie-input">prefix <span>al<span class="caret"></span></span></div>
+              <div class="trie-branches"><span>algorithm</span><span>algebra</span><span>alphabet</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type"><span>02 / 04</span> Data structures</p>
+            <h3 id="trie-title">Word Suggestion System</h3>
+            <p>I built a prefix search engine in Java and a React interface that shows how each typed character narrows the search.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Trie</li><li>React</li></ul>
+            <dl class="case-notes">
+              <div><dt>Prefix lookup</dt><dd>I stored the dictionary in a trie. Each node maps characters to children, so finding a prefix of length L takes O(L) steps.</dd></div>
+              <div><dt>Collecting suggestions</dt><dd>A depth-first search visits the matching subtree and returns complete words. For example, &ldquo;al&rdquo; can lead to &ldquo;algebra&rdquo; and &ldquo;algorithm&rdquo; without scanning unrelated branches.</dd></div>
+              <div><dt>Loading the dictionary</dt><dd>I exposed the trie through the JDK HTTP server. On startup, a checksum determines whether the saved tree still matches the CSV. If the data changes, the app rebuilds the index.</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="https://word-trie-kk.vercel.app" target="_blank" rel="noopener" aria-label="Word Suggestion System live demo">Live demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/kowsikkk/WordSuggestionSystem" target="_blank" rel="noopener" aria-label="Word Suggestion System source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="eduquest" aria-labelledby="edu-title">
+          <div class="project-art project-art--edu" aria-hidden="true">
+            <div class="quest-art">
+              <header>EduQuest <span>Offline quiz</span></header>
+              <small>Mathematics &middot; Fractions</small>
+              <strong>Which fraction equals 1/2?</strong>
+              <div><b>1/4</b><b>2/4 &#10003;</b><b>3/4</b></div>
+              <footer>Progress saved on this device</footer>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type"><span>03 / 04</span> Education technology</p>
+            <h3 id="edu-title">EduQuest</h3>
+            <p>I built EduQuest for rural schools with unreliable internet. Students can take quizzes in English or Tamil, ask Vidyabot questions about a lesson and keep learning offline.</p>
+            <ul class="tags" aria-label="Technologies"><li>Spring Boot</li><li>React</li><li>MySQL</li><li>IndexedDB</li></ul>
+            <dl class="case-notes">
+              <div><dt>Finding answers</dt><dd>I used retrieval-augmented generation (RAG) to ground Vidyabot&rsquo;s answers in lesson material. Offline, TF-IDF weights the words in downloaded lessons and cosine similarity ranks the passages closest to the question.</dd></div>
+              <div><dt>Choosing the next lesson</dt><dd>I combined eligibility rules and six weighted signals with user-based collaborative filtering. The system compares student&ndash;lesson histories using cosine similarity. Rules also give new learners a starting point.</dd></div>
+              <div><dt>Adapting difficulty</dt><dd>I used Bayesian Knowledge Tracing to update the estimated mastery of a skill after each attempt. K-means clustering groups learning patterns into three sets for teachers to review.</dd></div>
+              <div><dt>Offline progress</dt><dd>I queued attempts in IndexedDB and synced them after reconnection. The server checks for duplicate attempts and resolves conflicts so a retry cannot count the same work twice.</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="https://eduquest-kk.vercel.app" target="_blank" rel="noopener" aria-label="EduQuest live demo">Live demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/kowsikkk/Gamified-Learning-Platform-for-Rural-Education" target="_blank" rel="noopener" aria-label="EduQuest source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="support" aria-labelledby="support-title">
+          <div class="project-art project-art--support" aria-hidden="true">
+            <div class="ticket-art"><span>Support queue</span><div><b>New ticket</b><small>Open</small></div><div><b>Agent assigned</b><small>In progress</small></div><div><b>Issue resolved</b><small>Closed</small></div></div>
+          </div>
+          <div class="project-body">
+            <p class="project-type"><span>04 / 04</span> Full-stack application</p>
+            <h3 id="support-title">Customer Support</h3>
+            <p>I built a shared ticket queue that gives customers, agents, and administrators different views of the same support request.</p>
+            <ul class="tags" aria-label="Technologies"><li>Spring Boot</li><li>React</li><li>MySQL</li><li>Tailwind CSS</li></ul>
+            <dl class="case-notes">
+              <div><dt>Customer intake</dt><dd>I built a React form for categorizing issues and choosing priority. Customers can return to their dashboard to check the status of their requests.</dd></div>
+              <div><dt>Agent workflow</dt><dd>I connected the queue to Spring Boot endpoints for assignment and status changes. Agents can see which tickets need their attention and update them as work progresses.</dd></div>
+              <div><dt>Permissions</dt><dd>I checked role, ownership, and assignment on the server before allowing status updates. Administrators manage priority options separately from day-to-day ticket handling.</dd></div>
+            </dl>
+            <div class="project-links">
+              <a href="https://customer-support-kk.vercel.app" target="_blank" rel="noopener" aria-label="Customer Support live demo">Live demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/kowsikkk/Customer-Support-Ticket-Management-System" target="_blank" rel="noopener" aria-label="Customer Support source on GitHub">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <div>
+          <h2 id="about-title">About me</h2>
+          <p class="about-lead">I’m an Information Technology undergraduate focused on software engineering.</p>
+          <p>I enjoy working across the stack, from designing a REST API and modeling its data to building the React screens that make it useful. I practice data structures and algorithms alongside my application work.</p>
+          <div class="text-links"><a href="https://leetcode.com/u/kowsi40vq/" target="_blank" rel="noopener">LeetCode ↗</a><a href="https://www.geeksforgeeks.org/user/kowsi40vq/" target="_blank" rel="noopener">GeeksforGeeks ↗</a></div>
+        </div>
+        <dl class="toolkit">
+          <div><dt>Languages</dt><dd>Java, C++, SQL</dd></div>
+          <div><dt>Backend &amp; data</dt><dd>Spring Boot, REST APIs, MySQL</dd></div>
+          <div><dt>Frontend</dt><dd>React, Tailwind CSS</dd></div>
+          <div><dt>Foundations</dt><dd>Data structures and algorithms, MVC</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section shell experience" id="experience" aria-labelledby="experience-title">
+      <div class="experience-heading">
+        <h2 id="experience-title">Experience &amp; education</h2>
+        <a class="button button--quiet" href="https://drive.google.com/file/d/19o2P6edHUKnAYFcRLfgvJOeMWoyI_b3q/view?usp=sharing" target="_blank" rel="noopener">View r&eacute;sum&eacute; <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="timeline">
+        <article><p>2023–2027</p><div><h3>Bachelor’s in Information Technology</h3><p>Sri Krishna College of Engineering and Technology, Coimbatore, Tamil Nadu, India</p><p>CGPA 8.2 (up to the current semester)</p></div></article>
+        <article><p>2022&ndash;2023</p><div><h3>Higher Secondary Certificate (HSC)</h3><p>80%</p></div></article>
+        <article><p>2025</p><div><h3>4th place, HackVega</h3><p>National-level hackathon organized by MyCareernet.</p><p>Recognized for innovation, technical excellence, and strong problem-solving skills.</p></div></article>
+        <article><p>Oct–Dec 2025</p><div><h3>Software Development Intern</h3><p>Infosys Springboard Internship 6.0</p><p>Built ResolveIT using Java, Spring Boot, React, and MySQL. Applied MVC architecture, REST API design, database integration, and debugging.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div>
+          <h2 id="contact-title">Let’s connect.</h2>
+          <p>Interested in discussing a software engineering role? I’d like to hear from you.</p>
+          <a class="contact-link" href="tel:+918754983621">+91 87549 83621</a>
+          <a class="contact-link" href="mailto:kowsik.k15@gmail.com">kowsik.k15@gmail.com</a>
+        </div>
+        <div class="actions">
+          <a class="button button--quiet" href="https://www.linkedin.com/in/kowsikkumar" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>© Kowsik Kumar P</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
